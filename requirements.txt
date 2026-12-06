@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit>=1.40,<2
+openpyxl>=3.1,<4
+huggingface_hub>=0.26,<1
+torch==2.12.1+cpu
+pandas>=2.0,<3
